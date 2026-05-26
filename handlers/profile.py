@@ -16,7 +16,7 @@ router = Router()
 
 # ⬇️ BURAYA KENDİ TELEGRAM ID'NİZİ YAZIN
 # ID öğrenmek için: @userinfobot'a /start yazın
-ADMIN_ID = 123456789
+ADMIN_ID = 7624654808
 
 MEDALS = ["🥇", "🥈", "🥉", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"]
 
