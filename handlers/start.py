@@ -12,7 +12,7 @@ from keyboards import main_menu_keyboard
 router = Router()
 
 WELCOME_TEXT = (
-    "🎙 <b>Milyona Giden Yol'a Hoş Geldiniz!</b>\n\n"
+    "🎙 <b>Kim Milyoner Olmak İster’e Hoş Geldiniz!</b>\n\n"
     "Bu oyunda <b>10 soruyu</b> doğru cevaplayarak "
     "<b>1.000.000 TL</b> kazanabilirsiniz!\n\n"
     "Her soruyu cevaplamak için <b>60 saniyeniz</b> var.\n"
